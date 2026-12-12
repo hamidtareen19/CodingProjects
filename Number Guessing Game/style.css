@@ -4,20 +4,29 @@
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
-
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:rgb(41, 58, 92) ;
+}
 
 .container{
-    width: 100%;
-    min-height: 100vh;
+    width: 50%;
+    height: 800px;
     display: flex;
     justify-content: center;
     flex-direction: column;
     align-items: center;
     background-color: 	#101827;
+    border-radius: 10px;
+    box-shadow: 10px 10px rgb(165, 164, 164, 8%);
+    
 }
 
 .icon{
-    width: 30%;
+    width: 80%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -49,7 +58,7 @@
 }
 
 .main-info{
-    width:30%;
+    width:80%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -90,7 +99,7 @@
 }
 
 .display{
-    width: 30%;
+    width: 80%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -105,20 +114,15 @@
 .first-child{
     margin-bottom: 10px;
 }
-.screen{
+.display input{
     width: 100%;
     height: 70px;
-    background-color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
     border-radius: 10px;
-}
-.screen p{
-    font-size: 9px;
-    margin-top:10px ;
-    color: grey;
 }
 .game-btn{
     width: 100%;
@@ -138,45 +142,27 @@
 }
 
 .hint{
-    width: 30%;
+    width: 80%;
     height: 60px;
     background-color: 	#1E2D43;
     border-radius: 10px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    flex-direction: column;
     margin-top: 5px;
-}
-.feedback h4{
     color: white;
-    margin-left: 10px;
+    display: none;
+    
 }
-.feedback p{
-    color: white;
-    margin-left: 10px;
-    font-size: 10px;
+.hint h4,p{
+    margin: 5px 20px 0 20px ;
 }
 
-.Waiting{
-    font-size: 11px;
-    background-color: rgb(248, 74, 17, 50%);
-    padding: 5px;
-    border-radius: 10px;
-    color: rgb(255, 87, 31);
-    margin-right: 10px;
-}
 
-.score{
-    width: 30%;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 10px;
-    margin-top:  5px;
-}
 
 .attempts{
-    width: 50%;
+    width: 80%;
     height: 60px;
     background-color: 	#1E2D43;
     border-radius: 10px;
@@ -185,6 +171,7 @@
     align-items:center ;
     flex-direction: column;
     color: white;
+    margin-top: 10px;
 }
 
 .player-score{
@@ -200,7 +187,7 @@
 }
 
 .playe-again{
-    width: 30%;
+    width: 80%;
     height: 40px;
     background-color:#101827;
     border: solid 2px gray;
@@ -209,7 +196,7 @@
     cursor: pointer;
     color: white;
     font-weight: bold;
-    margin-top: 5px;
+    margin-top: 10px;
 }
 .playe-again:hover{
     background-color: #5cc2f2;

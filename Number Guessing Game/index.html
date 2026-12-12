@@ -30,32 +30,20 @@
 
         <div class="display">
             <p class="first-child">Enter your guess</p>
-            <div class="screen">
-                <h4 id="guess-number" class="color-change">?</h4>
-                <p>Type a number from 1 to 100</p>
-            </div>
+            <input type="number" id="guess-number" placeholder="Type a number from 1 to 100">
             <button id="game-btn" class="game-btn">CHECK MY GUESS</button>
         </div>
 
-        <div class="hint">
-            <div class="feedback">
-                <h4>Game feedback</h4>
-                <p>Your hint will appear Here!</p>
-            </div>
-            <p class="Waiting">Waiting</p>
+        <div class="hint" id="hint">
+                <h4>Hint!!</h4>
+                <p id="game-hint"></p>
         </div>
 
-        <div class="score">
             <div class="attempts">
                 <p>ATTEMPTS</p>
-                <p>0/10</p>
+                <p id="attempt-val">0</p>
             </div>
-            <div class="player-score">
-                <p>YOUR SCORE</p>
-                <p>0</p>
-            </div>
-        </div>
-        <button id="playe-again" class="playe-again">Play Again</button>
+        <button id="play-again" class="playe-again">Play Again</button>
     </div>
 </body>
 </html>
