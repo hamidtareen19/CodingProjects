@@ -26,7 +26,7 @@ gameButton.addEventListener("click", function(){
     }else{
     hinnt.style.display = "block"
     document.querySelector(".hint h4").style.display = "none";
-    gameHint.innerHTML = "Genius! You found it"}
+    gameHint.innerHTML = " 🎉 Genius! You found it"}
 
 
     attemPt ++;
@@ -37,7 +37,7 @@ gameButton.addEventListener("click", function(){
  
 function attemptTime(){
     if (attemPt >= 10){
-    document.querySelector(".hint h4").style.display = "block";
+    document.querySelector(".hint h4").style.display = "none";;
     gameHint.innerHTML = "You are out of moves."
     gameOver = true;
     }

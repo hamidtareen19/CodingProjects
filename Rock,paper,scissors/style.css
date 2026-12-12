@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(0, 0, 45);
+}
+
+.container{
+    width: 50%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(0, 74%, 54%,90%) ;
+    border-radius: 15px;
+    color: rgb(78, 11, 11,);
+}
+
+.hands{
+    margin-top: 150px;
+    margin-bottom: 50px;
+}
+.computer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom:52px;
+}
+.computer p{
+    margin-top: 20px;
+}
+.scores{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+#rock{
+    padding: 30px;
+    background-color: #06B6D4;
+    border: solid 2px #18181B;
+    outline: none;
+    border-radius: 20px;
+}
+#rock:hover{
+    background-color:#4ADE80 ;
+    color: #18181B;
+}
+#paper{
+    padding: 30px;
+    background-color: #06B6D4;
+    border: solid 2px #18181B;
+    outline: none;
+    border-radius: 20px;
+}
+#paper:hover{
+    background-color:#4ADE80 ;
+    color: #18181B;
+}
+#scissors{
+    padding: 30px;
+    background-color: #06B6D4;
+    border: solid 2px #18181B;
+    outline: none;
+    border-radius: 20px;
+}
+#scissors:hover{
+    background-color:#4ADE80 ;
+    color: #18181B;
+}
+
