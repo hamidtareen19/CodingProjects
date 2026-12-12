@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Number Guessing</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="icon">
+            <div class="game-icon">
+                <img src="icons/gamepad.png">
+                <h4>GUESS IT!</h4>
+            </div>
+            <p>Easy mode</p>
+        </div>
+
+        <div class="main-info">
+            <h2>Number Guessing</h2>
+            <p>Can you guess the secret number?</p>
+            <div class="game-info">
+                <p class="secret">THE SECRET NUMBER IS BETWEEN</p>
+                <p class="number">1 - 100</p>
+                <p class="pl-att">You have 10 attempts</p>
+            </div>
+        </div>
+
+        <div class="display">
+            <p class="first-child">Enter your guess</p>
+            <div class="screen">
+                <h4 id="guess-number" class="color-change">?</h4>
+                <p>Type a number from 1 to 100</p>
+            </div>
+            <button id="game-btn" class="game-btn">CHECK MY GUESS</button>
+        </div>
+
+        <div class="hint">
+            <div class="feedback">
+                <h4>Game feedback</h4>
+                <p>Your hint will appear Here!</p>
+            </div>
+            <p class="Waiting">Waiting</p>
+        </div>
+
+        <div class="score">
+            <div class="attempts">
+                <p>ATTEMPTS</p>
+                <p>0/10</p>
+            </div>
+            <div class="player-score">
+                <p>YOUR SCORE</p>
+                <p>0</p>
+            </div>
+        </div>
+        <button id="playe-again" class="playe-again">Play Again</button>
+    </div>
+</body>
+</html>
